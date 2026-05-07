@@ -1,4 +1,4 @@
-# Sprint 1
+# Sprint 0
 16 al 20 de abril de 2026
 
 ## Sprint Planning
