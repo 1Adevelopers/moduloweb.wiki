@@ -1,0 +1,30 @@
+# FlorApp 2026
+
+Bienvenidos al espacio de documentación oficial de FlorApp 2026, un proyecto académico desarrollado en el marco de la Tecnicatura Superior en Desarrollo Web y Aplicaciones Móviles.  
+FlorApp es una plataforma web educativa y lúdica que busca revalorizar la flora nativa de Córdoba mediante experiencias interactivas:
+
+## Profesores
+- Ivana Soledad ROJAS CÓRSICO
+- Augusto SCHAUMBURG
+- Laura Anahi ZAVIA
+
+## Equipo de Desarrollo
+- BALBASTRO Carlos Eduardo  
+- BENTIVOGLIO Ignacio Martín  
+- BOSQUE Ruben Dario  
+- FERNANDEZ Kiara  
+- HEREDIA Eric Victor Hugo  
+- LORENZATI María Florencia 
+
+## ¿Qué permite hacer FlorApp?
+- Registrarse y autenticarse de manera segura.
+- Explorar un catálogo de plantas con filtros avanzados.
+- Gestionar perfiles y preferencias.
+- Aprender de manera lúdica.
+- Diferentes juegos como: 
+  - memoria para reforzar reconocimiento visual.  
+  - Cuentos interactivos que convierten la información en narrativa divertida.  
+- Gestión docente para subir y controlar contenidos de forma segura.  
+
+
+> Proyecto académico — Instituto Superior Politécnico Córdoba (ISPC) — Cohorte 2026.
