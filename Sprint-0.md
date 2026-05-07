@@ -2,7 +2,7 @@
 
 ## Sprint Planning
 - **Horario:** 16:00 a 18:00 
-- ** Día:** Martes 27/03
+- **Día:** Martes 27/03
 - **Duración:** 2 hora 
 - **Formato:** virtual por Meet.
 
