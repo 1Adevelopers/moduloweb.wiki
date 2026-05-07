@@ -1,5 +1,4 @@
-# Sprint 1
-07 al 11 de mayo de 2026
+## Fecha del Sprint 1: 07 al 11 de mayo de 2026
 
 ## Sprint Planning
 - **Horario:** 16:00 a 18:00 
