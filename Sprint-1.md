@@ -24,16 +24,17 @@
 
 ### 2. División de tareas:
 - Rehacer el modelo inicial y el endpoint de prueba con APIView: **Florencia** e **Ignacio**
-- Trabajar en el dashboard de Home: **Kiara**
-- Trabajar en el dashboard de Administrador (UML): **Dario** y **Carlos**
+- Trabajar en el dashboard de Home: **Florencia**
+- Trabajar en el dashboard de Administrador y Docente (UML): **Dario** y **Carlos**
 - Trabajar en el dashboard de Quienes Somos: **Florencia** e **Ignacio**
 - Implementar formularios reactivos: **Kiara** y **Dario**
-- Crear endpoints para operaciones CRUD: **Kiara** y **Carlos**
-- Crear modelos según DER: **Kiara** y **Eric**
+- Crear endpoints para operaciones CRUD: **Eric**
+- Crear modelos según DER: **Eric**
+- Unificación de estilos visuales: **Florencia** e **Ignacio**
 - Optimizar imágenes recolectadas y convertirlas a .webp: **Carlos**
 - Creación y redacción de Wiki: **Florencia** e **Ignacio**
-- Criterios de aceptación a requerimientos no funcionales: **Florencia** e **Ignacio**
-- Revisar y rehacer los Requisitos Funcionales (RF) y No Funcionales (RNF): **Carlos** y **Eric** 
+- Criterios de aceptación a requerimientos no funcionales: **Eric** 
+- Revisar y rehacer los Requisitos Funcionales (RF) y No Funcionales (RNF): **Eric** **Florencia** e **Ignacio**
 - DER y ML: **Todos**
 - Redactar documento desde guía modelo: **Todos**
 
