@@ -51,3 +51,22 @@
 - Crear endpoints para operaciones CRUD
 - Códigos de http (200, 201, 204, 400, 404)
 - Redactar documento con **Guia modelo**
+
+
+## REGISTRO DE DAILYS
+
+### Florencia Lorenzati
+
+| Día / Fecha        | Tarea                                                                 |
+|--------------------|----------------------------------------------------------------------|
+| 22/04 - 24/04      | Se recolectaron imágenes de árboles nativos con licencia CC0 en drive compartido de recursos. |
+| 24/04 - 26/04      | Búsqueda de información principal y bibliografía sobre plantas nativas y flora autóctona. |
+| 27/04 - 28/04      | Análisis de sitios de flora nativa (UX/UI, contenido, etc). Se crea plantilla para analizar sitios. Investigué Kahoot!. |
+| 01/05              | Colaboración en redacción de textos educativos adaptados a niños. Creación de plantilla para recolectar información de especie. Definición de wireframes iniciales y diseño en Figma. |
+| 05/05 (Martes)     | Reunión con el equipo. |
+| 06/05              | **Backend - corrección Ev.1**: Rehacer modelo inicial y endpoint de prueba con APIView y Response de DRF. <br> Creación de rama `fix/modelo-clases-endpoint-apiview`. <br> Corrección modelo de clases especie, adición de `categoriaespecie`, ruta `especies`, modificación objeto especie en JSON y carga de datos iniciales. |
+| 07/05              | Creación de la wiki: Home (Bienvenida, profesores, equipo, uso básico). Documentación Actividad 3: Carátula, contexto, problema, pain points, justificación, alcance (in-scope / out-scope / responsabilidades). |
+| 09/05              | Unificación de variables globales (colores, tipografías, botones). Modificación estilo visual de Home. Documentación Actividad 3: pulido de requerimientos funcionales y no funcionales. |
+| 10/05              | `feature/style`: maquetado de galería de fichas. <br> Se agrega carpeta `assets` dentro de `src` con fotos de plantas. <br> Modificación estilo de sidebar en dashboard, corrección de `approutes`, modificación botón header para redirigir a galería de fichas. <br> Creación de rama `docs` y subida del diagrama entidad-relación. <br> Colaboración en redacción de ceremonias y documentación del proyecto. <br> Creación pestaña documentación y enlaces en wiki. <br> Documentación Actividad 3: índice y bibliografía. |
+| 11/05              | Colaboración en documentación del proyecto: pulido de criterios de aceptación. En wiki: requerimientos funcionales y no funcionales, historias de usuario con criterios de aceptación. Revisión general del proyecto. |
+| 12/05              | Se modifica nombre de carpeta de imágenes a `public` y se cambian rutas. |
