@@ -87,3 +87,55 @@
 | 10/05              | `feature/style`: maquetado de galería de fichas. <br> Se agrega carpeta `assets` dentro de `src` con fotos de plantas. <br> Modificación estilo de sidebar en dashboard, corrección de `approutes`, modificación botón header para redirigir a galería de fichas. <br> Creación de rama `docs` y subida del diagrama entidad-relación. <br> Colaboración en redacción de ceremonias y documentación del proyecto. <br> Creación pestaña documentación y enlaces en wiki. <br> Documentación Actividad 3: índice y bibliografía. |
 | 11/05              | Colaboración en documentación del proyecto: pulido de criterios de aceptación. En wiki: requerimientos funcionales y no funcionales, historias de usuario con criterios de aceptación. Revisión general del proyecto. |
 | 12/05              | Se modifica nombre de carpeta de imágenes a `public` y se cambian rutas. feat: se arma crud con apiview y configura las rutas de la app de fichas. Se crea la rama feature/formulariohome y se realiza formulario reactivo en la sección Home.|
+
+
+### Carlos Balbastro
+
+| Día / Fecha   | Tarea |
+|----------------|--------|
+| 22/04 - 24/04 | Investigación de especies autóctonas y exóticas de Córdoba. Recolección y organización de recursos visuales para el proyecto. |
+| 24/04 - 26/04 | Búsqueda de información y referencias sobre flora nativa y especies exóticas para contenido educativo de la plataforma. |
+| 27/04 - 28/04 | Análisis de sitios de flora nativa (UX/UI, contenido y estructura). Investigación de referencias visuales y experiencia orientada a niños. |
+| 01/05 | Colaboración en definición de identidad visual junto a Dario Bosque: selección de paleta de colores, tipografías y estilo visual lúdico/dinámico para público de 10 a 14 años. |
+| 05/05 | Reunión con el equipo para organización de tareas y revisión de avances del sprint. |
+| 06/05 | Implementación y revisión de códigos de respuesta HTTP en backend (200, 201, 204, 400 y 404). Colaboración en revisión de endpoints y estructura API con Django REST Framework. |
+| 07/05 | Colaboración en documentación de Actividad 3: revisión de requerimientos funcionales y no funcionales. Participación en organización de documentación y diagramas del proyecto. |
+| 09/05 | Optimización de imágenes del proyecto y conversión a formato `.webp` para mejorar rendimiento y carga de recursos visuales. |
+| 10/05 | Trabajo en dashboard administrador (rol docente). Ajustes visuales e integración de contenido y assets en frontend. Colaboración en maquetación de componentes Angular y control de flujo sin hardcodeo. |
+| 11/05 | Revisión general del proyecto y colaboración en documentación: criterios de aceptación, requerimientos funcionales y no funcionales. Participación en preparación de demo funcional. |
+| 12/05 | Integración de assets optimizados en frontend. Ajustes en rutas y estructura de recursos visuales. Colaboración en pruebas generales de navegación, interfaz y experiencia de usuario. |
+
+
+### Ruben Dario Bosque
+
+| Día / Fecha   | Tarea |
+|----------------|--------|
+| 22/04 - 24/04 | Investigación de referencias visuales y estilos gráficos orientados a plataformas educativas para niños. |
+| 24/04 - 26/04 | Colaboración en búsqueda de recursos gráficos y análisis de identidad visual para la plataforma. |
+| 27/04 - 28/04 | Participación en análisis de sitios de flora nativa (UX/UI, contenido y experiencia visual). |
+| 01/05 | Co-coordinación de identidad visual junto a Carlos Balbastro: definición de paleta de colores, tipografías y estilo visual lúdico/dinámico para público de 10 a 14 años. |
+| 05/05 | Reunión con el equipo para revisión de avances y organización de tareas del sprint. |
+| 06/05 | Colaboración en documentación general del proyecto y organización de tareas relacionadas al dashboard administrador. |
+| 07/05 | Redacción y revisión de textos educativos y fichas de especies para adaptar el contenido a un público infantil. |
+| 09/05 | Implementación de formulario reactivo en Angular con validaciones (campos requeridos, longitud mínima/máxima y formatos). |
+| 10/05 | Trabajo en dashboard administrador junto a Carlos Balbastro. Ajustes visuales e integración de componentes en frontend Angular. |
+| 11/05 | Participación en revisión de interfaz y experiencia de usuario. Ajustes visuales y validación de navegación e interacción. |
+| 12/05 | Colaboración en documentación final del proyecto y pruebas generales de funcionamiento de frontend y formularios. |
+| 12/05 | Creación de tablero Kanban, adaptación de Historias de usuarios a las issues. Creacion de etiquetas para prioridades |
+
+
+### Eric Victor Hugo Heredia
+
+| Día / Fecha   | Tarea |
+|----------------|--------|
+| 22/04 - 24/04 | Investigación de referencias para diseño del logotipo e identidad visual del proyecto. |
+| 24/04 - 26/04 | Documentación del flujo de integración del repositorio (`develop → test/review → main`) y reglas de eliminación de ramas. |
+| 27/04 - 28/04 | Participación en análisis de sitios de flora nativa (UX/UI, contenido y funcionalidades educativas). |
+| 01/05 | Colaboración en revisión y redacción de requerimientos funcionales (RF) y no funcionales (RNF). |
+| 05/05 | Reunión con el equipo para organización de tareas y seguimiento de avances del sprint. |
+| 06/05 | Creación de modelos Django según el DER acordado. Implementación de serializadores y configuración inicial de endpoints CRUD con Django REST Framework. |
+| 07/05 | Redacción de Historias de Usuario con criterios de aceptación. Carga de historias como Issues en GitHub. |
+| 09/05 | Configuración de rutas locales del backend y ajustes de estructura API. Revisión de funcionamiento de endpoints y respuestas. |
+| 10/05 | Implementación de formulario reactivo en Angular para la Home con validaciones de campos requeridos, longitud mínima/máxima y formatos. |
+| 11/05 | Colaboración en documentación técnica y revisión general del proyecto: RF, RNF, criterios de aceptación y diagramas. |
+| 12/05 | Ajustes y pruebas generales de backend y frontend. Validación de navegación, integración de funcionalidades y revisión final de documentación.|
