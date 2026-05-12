@@ -154,7 +154,8 @@ Día / Fecha | Tarea |
 09/05 | Modificación y mejora de estilos visuales en componentes Angular. Corrección de rutas y organización de carpetas del proyecto.|
 10/05 | Trabajo con GitHub: commits, push y sincronización de ramas. Integración de cambios en develop y resolución de conflictos de merge.|
 11/05 | Revisión general del proyecto y pruebas de funcionamiento de componentes frontend. Colaboración en verificación de navegación y estructura visual.|
-12/05 | Corrección de rutas de imágenes y recursos estáticos. Ajustes visuales en componentes y actualización de enlaces de navegación.|
+12/05 | Desarrollo de operaciones CRUD para ImagenEspecie utilizando ModelViewSet y métodos HTTP (GET, POST, PUT, DELETE) en Django REST Framework. |
+
 
 
 
