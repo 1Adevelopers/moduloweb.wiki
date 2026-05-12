@@ -55,6 +55,23 @@
 
 ## REGISTRO DE DAILYS
 
+### Ignacio Martín Bentivoglio
+
+| Día / Fecha        | Tarea                                                                 |
+|--------------------|----------------------------------------------------------------------|
+| 27/04 - 28/04      | Análisis de sitios de flora nativa (UX/UI, contenido). Ejemplo: *Guía de Plantas Nativas - LA NACIÓN*. |
+| 01/05              | Colaboración en la redacción de textos educativos adaptados a niños. |
+| 03/05              | Diseño de logotipo: boceto inicial y presentación de marca. |
+| 05/05              | Reunión con el equipo. |
+| 06/05              | **Backend - corrección Ev.1**: Rehacer modelo inicial y endpoint de prueba con APIView y Response de DRF. <br> Corrección de evidencia anterior (clase especie + clase categoría + objeto). <br> Creación de serializadores basados en modelos. <br> Reemplazo de `render` y `@api_view` por clase APIView en Especie. |
+| 07/05              | **Wiki**: <br> Sprint 0: creación de plantilla para sprints. <br> Sprint 1: documentación (fecha, sprint planning, resumen de reunión, actividades, backlog, tareas). <br> Documentación Actividad 3: elevator pitch, alcance del proyecto, fases futuras. |
+| 08/05              | **feature/style**: renovación de estilo en navbar. |
+| 09/05              | **feature/style**: <br> Creación de rama `feature/style` para unificación de estilos. <br> Modificación visual de Login y página “En proceso”. <br> Unificación de estilos en todas las páginas. <br> **feature/galeriafichas**: rama creada desde `develop` para galería de fichas. <br> Creación de **componente** galería fichas y ruteo. <br> Documentación Actividad 3: requerimientos funcionales y no funcionales. |
+| 10/05              | **feature/galeriafichas**: <br> Funcionalidad en cards: al hacer clic muestran información. <br> Merge branch `develop` → `feature/galeriafichas`. <br> **docs**: subida de diagrama de clases. <br> Creación en wiki de sección “Ceremonias de Scrum”. |
+
+
+
+
 ### Florencia Lorenzati
 
 | Día / Fecha        | Tarea                                                                 |
