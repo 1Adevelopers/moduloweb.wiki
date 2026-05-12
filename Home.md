@@ -27,4 +27,10 @@ FlorApp es una plataforma web educativa y lúdica que busca revalorizar la flora
 - Gestión docente para subir y controlar contenidos de forma segura.  
 
 
+## Índice de secciones principales
+- [Documentos y Enlaces Útiles](https://github.com/1Adevelopers/moduloweb/wiki/Documentos-y-Enlaces-%C3%9Atiles)
+- [Requerimientos Funcionales y No Funcionales](https://github.com/1Adevelopers/moduloweb/wiki/Requerimientos-Funcionales-y-No-Funcionales)
+- [Historias de Usuario](https://github.com/1Adevelopers/moduloweb/wiki/Historias-de-Usuario)
+- [Sprint 1](https://github.com/1Adevelopers/moduloweb/wiki/Sprint-1)
+
 > Proyecto académico — Instituto Superior Politécnico Córdoba (ISPC) — Cohorte 2026.
