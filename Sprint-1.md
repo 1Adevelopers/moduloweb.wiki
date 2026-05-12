@@ -139,3 +139,22 @@
 | 10/05 | Implementación de formulario reactivo en Angular para la Home con validaciones de campos requeridos, longitud mínima/máxima y formatos. |
 | 11/05 | Colaboración en documentación técnica y revisión general del proyecto: RF, RNF, criterios de aceptación y diagramas. |
 | 12/05 | Ajustes y pruebas generales de backend y frontend. Validación de navegación, integración de funcionalidades y revisión final de documentación.|
+
+### Kiara Fernandez
+
+Día / Fecha | Tarea |
+----------------| ---------|
+22/04 - 24/04 | Configuración inicial del entorno de trabajo. Instalación de herramientas necesarias y organización del repositorio en GitHub.|
+24/04 - 26/04 | Investigación sobre estructura frontend/backend y organización del proyecto. Análisis de componentes, rutas y funcionamiento general en Angular.|
+27/04 - 28/04 | Creación y configuración de ramas develop y feature/login. Resolución de conflictos y práctica de integración de cambios mediante merge y pull requests.|
+01/05 | Desarrollo inicial del formulario de inicio de sesión en Angular. Maquetado y pruebas de navegación entre componentes.|
+03/05 | Desarrollo y diseño de la barra de navegación del sitio. Implementación de enlaces de navegación y adaptación de estilos visuales.|
+05/05 | Reunión con el equipo y organización de tareas del proyecto.|
+07/05 | Configuración y prueba de base de datos en MySQL Workbench. Creación y ejecución de scripts SQL relacionados al proyecto.|
+09/05 | Modificación y mejora de estilos visuales en componentes Angular. Corrección de rutas y organización de carpetas del proyecto.|
+10/05 | Trabajo con GitHub: commits, push y sincronización de ramas. Integración de cambios en develop y resolución de conflictos de merge.|
+11/05 | Revisión general del proyecto y pruebas de funcionamiento de componentes frontend. Colaboración en verificación de navegación y estructura visual.|
+12/05 | Corrección de rutas de imágenes y recursos estáticos. Ajustes visuales en componentes y actualización de enlaces de navegación.|
+
+
+
