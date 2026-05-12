@@ -63,7 +63,7 @@
 | 24/04 - 26/04      | Búsqueda de información principal y bibliografía sobre plantas nativas y flora autóctona. |
 | 27/04 - 28/04      | Análisis de sitios de flora nativa (UX/UI, contenido, etc). Se crea plantilla para analizar sitios. Investigué Kahoot!. |
 | 01/05              | Colaboración en redacción de textos educativos adaptados a niños. Creación de plantilla para recolectar información de especie. Definición de wireframes iniciales y diseño en Figma. |
-| 05/05 (Martes)     | Reunión con el equipo. |
+| 05/05              | Reunión con el equipo. |
 | 06/05              | **Backend - corrección Ev.1**: Rehacer modelo inicial y endpoint de prueba con APIView y Response de DRF. <br> Creación de rama `fix/modelo-clases-endpoint-apiview`. <br> Corrección modelo de clases especie, adición de `categoriaespecie`, ruta `especies`, modificación objeto especie en JSON y carga de datos iniciales. |
 | 07/05              | Creación de la wiki: Home (Bienvenida, profesores, equipo, uso básico). Documentación Actividad 3: Carátula, contexto, problema, pain points, justificación, alcance (in-scope / out-scope / responsabilidades). |
 | 09/05              | Unificación de variables globales (colores, tipografías, botones). Modificación estilo visual de Home. Documentación Actividad 3: pulido de requerimientos funcionales y no funcionales. |
