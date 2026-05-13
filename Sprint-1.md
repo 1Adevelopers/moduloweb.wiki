@@ -67,7 +67,9 @@
 | 07/05              | **Wiki**: <br> Sprint 0: creación de plantilla para sprints. <br> Sprint 1: documentación (fecha, sprint planning, resumen de reunión, actividades, backlog, tareas). <br> Documentación Actividad 3: elevator pitch, alcance del proyecto, fases futuras. |
 | 08/05              | **feature/style**: renovación de estilo en navbar. |
 | 09/05              | **feature/style**: <br> Creación de rama `feature/style` para unificación de estilos. <br> Modificación visual de Login y página “En proceso”. <br> Unificación de estilos en todas las páginas. <br> **feature/galeriafichas**: rama creada desde `develop` para galería de fichas. <br> Creación de **componente** galería fichas y ruteo. <br> Documentación Actividad 3: requerimientos funcionales y no funcionales. |
-| 10/05              | **feature/galeriafichas**: <br> Funcionalidad en cards: al hacer clic muestran información. <br> Merge branch `develop` → `feature/galeriafichas`. <br> **docs**: subida de diagrama de clases. <br> Creación en wiki de sección “Ceremonias de Scrum”. |
+| 10/05              | **feature/galeriafichas**: <br> Funcionalidad en cards: al hacer clic muestran información. <br> Merge branch `develop` → `feature/galeriafichas`. <br> **docs**: subida de diagrama de clases. <br> Creación en wiki de sección “Ceremonias de Scrum”. <br> Se modifican Historias de Usuario cargadas en Issues y project Kanban. |
+| 12/05              | **feature/galeriafichas**: <br> Funcionalidad en cards: al hacer clic muestran información. <br> Merge branch `develop` → `feature/modelcrud`. <br> Feat: Se arma crud con apiview y configura las rutas de la app de **especies** <br> Se crean las clases <br> Se configuran respuestas HTTP <br> Se configuran rutas. |
+
 
 
 
@@ -87,6 +89,7 @@
 | 10/05              | `feature/style`: maquetado de galería de fichas. <br> Se agrega carpeta `assets` dentro de `src` con fotos de plantas. <br> Modificación estilo de sidebar en dashboard, corrección de `approutes`, modificación botón header para redirigir a galería de fichas. <br> Creación de rama `docs` y subida del diagrama entidad-relación. <br> Colaboración en redacción de ceremonias y documentación del proyecto. <br> Creación pestaña documentación y enlaces en wiki. <br> Documentación Actividad 3: índice y bibliografía. |
 | 11/05              | Colaboración en documentación del proyecto: pulido de criterios de aceptación. En wiki: requerimientos funcionales y no funcionales, historias de usuario con criterios de aceptación. Revisión general del proyecto. |
 | 12/05              | Se modifica nombre de carpeta de imágenes a `public` y se cambian rutas. feat: se arma crud con apiview y configura las rutas de la app de fichas. Se crea la rama feature/formulariohome y se realiza formulario reactivo en la sección Home.|
+| 13/05              | Se modifica nombre de carpeta de imágenes a `public` y se cambian rutas. feat: se arma crud con apiview y configura las rutas de la app de fichas. Se crea la rama feature/formulariohome y se realiza formulario reactivo en la sección Home.|
 
 
 ### Carlos Balbastro
@@ -122,6 +125,7 @@
 | 11/05 | Participación en revisión de interfaz y experiencia de usuario. Ajustes visuales y validación de navegación e interacción. |
 | 12/05 | Colaboración en documentación final del proyecto y pruebas generales de funcionamiento de frontend y formularios. |
 | 12/05 | Creación de tablero Kanban, adaptación de Historias de usuarios a las issues. Creacion de etiquetas para prioridades |
+
 
 
 ### Eric Victor Hugo Heredia
