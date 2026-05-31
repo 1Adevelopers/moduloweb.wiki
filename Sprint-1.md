@@ -161,5 +161,24 @@ Día / Fecha | Tarea |
 12/05 | Desarrollo de operaciones CRUD para ImagenEspecie utilizando ModelViewSet y métodos HTTP (GET, POST, PUT, DELETE) en Django REST Framework. |
 
 
+## SPRINT REVIEW (REVISIÓN DEL SPRINT)
+- **Objetivo de la sesión:** Validar el incremento funcional inicial (MVP), verificar el cumplimiento de los requerimientos técnicos y ajustar la arquitectura ante el feedback recibido.
 
+### Análisis del Incremento y Adaptación del Producto:
+1. **Frontend:** Se implementó el sistema de ruteo centralizado, la estructura base de los dashboards y los primeros formularios reactivos con validaciones básicas de cliente.
+2. **Backend e integración:** Se establecieron los endpoints CRUD fundamentales mediante `APIView` y se configuraron las respuestas HTTP estándar (200, 201, 204, 400, 404), garantizando la integridad entre los modelos de Django y la API REST.
 
+## SPRINT RETROSPECTIVE (RETROSPECTIVA DEL SPRINT)
+### 1. ¿Qué salió bien durante este sprint?
+* Establecimiento exitoso del flujo de trabajo en Git, utilizando ramas `main` y `develop` para el trabajo colaborativo.
+* Implementación funcional de formularios reactivos validados.
+* Configuración efectiva de la comunicación cliente-servidor mediante Django REST Framework, cumpliendo con los códigos de estado HTTP requeridos.
+
+### 2. ¿Qué obstáculos encontramos o qué salió mal?
+* **Arquitectura de carpetas:** La organización inicial fue demasiado plana, requiriendo una refactorización hacia una estructura modular por funcionalidad.
+* **Patrones de diseño:** Se detectó el uso de sintaxis y componentes heredados de versiones anteriores de Angular, los cuales necesitan actualización urgente en un proximo sprint a los estándares de la versión 21.
+
+### 3. Acciones de mejora y compromisos para el Sprint 2:
+* **Modularización:** Adoptar una estructura de carpetas por funcionalidad (ej. `Authentication`, `Dashboard`) para mejorar la escalabilidad.
+* **Refactorización:** Migrar componentes al esquema *Standalone* de Angular 21 y eliminar dependencias obsoletas como `CommonModule`.
+* **Auditoría de código:** Eliminar sistemáticamente código comentado y centralizar recursos visuales en la carpeta local `public`.
