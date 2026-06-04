@@ -25,16 +25,17 @@ Con los requerimientos oficiales de la Evidencia Integradora 3 consolidados, se 
 
 #### Asignación de actividades
 * **Implementación de servicios asincrónicos con HttpClient y manejo global de errores HTTP** (**Todos**).
-* **Módulo de Seguridad:** (**Kiara**).
-* **Módulo de Contacto:** (**Eric**).
+* **Registro:** (**Carlos** e **Ignacio**).
+* **Login:** (**Kiara**, **Carlos** e **Ignacio**).
+* **Módulo de Contacto e Interacciones:** (**Eric**).
 * **Dashboard Administrador:** (**Dario**).
-* **Dashboard Docente:** (**Carlos**).
+* **Dashboard Docente:** (**Florencia**).
 * **Galería de Fichas:** (**Florencia**).
-* **Servicio Flora:** Estructuración del servicio de plantas (**Ignacio**).
-* **Documentación:** Confección del informe técnico (**Todos**)
+* **Servicio Flora, Formulario y Lista de plantas** (**Ignacio**).
+* **Documentación:** (**Todos**)
 * **Actualizar Wiki:** (**Todos**).
 * **Actualizar README:** (**Ignacio**).
-* **Diseño Institucional:** Maquetación del póster (**Carlos**).
+* **Maquetación del póster** (**Carlos**).
 
 ## SPRINT REVIEW (REVISIÓN DEL SPRINT)
 - **Fecha de Reunión:** 
