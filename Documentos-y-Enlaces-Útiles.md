@@ -5,8 +5,9 @@
 | [Desarrollo Software](https://docs.google.com/document/d/1zg058a5bbeth7lj4P0pVDYGDT9O-WaktXjD6qrJR-YI/edit?usp=sharing) | Documentación inicial de proyecto de software + Anexo Documento Técnico Sprint 2 |
 | [Figma Wireframes](https://www.figma.com/design/bBayd3vW4ScRLqs3q27Hzi/FlorApp---1A-DEVELOPERS?m=auto&t=poxSkJr75DZ0ioIo-1) | Prototipos visuales y diseño de interfaz de FlorApp. |
 | [Diagramas](https://github.com/1Adevelopers/moduloweb/wiki/Diagramas) | DER - Modelo Relacional - Diagrama de Clases|
-| [DER](https://drive.google.com/file/d/1YX0KcJUetHdXioFPv0ss5zII2uBQzGYC/view) | Diagrama Entidad-Relación de la base de datos. |
-| [Diagrama de Clases](https://drive.google.com/file/d/11GkoTFY-5F1UJKK1oFAvYB1crUuak91T/view?usp=sharing) | Estructura de clases en la lógica del sistema. |
+| [DER](https://drive.google.com/file/d/1T3sAy5gNGopO0quXCsx740WV0umbWPUL/view) | Diagrama Entidad-Relación de la base de datos. |
+| [MR](https://drive.google.com/file/d/1j-Cm7R2znYXQepdFUjHLPgtHI5KugbkK/view) | Modelo relacional. |
+| [Diagrama de Clases](https://drive.google.com/file/d/1CO6DeqZwU3j3UbgAvDwuSTOITyYFpfx0/view) | Estructura de clases en la lógica del sistema. |
 | [Poster](https://canva.link/9fv72idxs6v96hs) | Documentación para defensa |
 
 ---
