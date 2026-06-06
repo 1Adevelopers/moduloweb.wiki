@@ -5,12 +5,12 @@
 * **Formato:** Virtual por Meet | **Participantes:** Todo el equipo.
 
 #### Resumen de la sesión
-Durante este primer encuentro, el equipo ejecutó una etapa de refactorización técnica orientada a alinear el código con los estándares más actuales de Angular 21. Aprovechamos la jornada para realizar una auditoría de buenas prácticas, eliminando elementos que, si bien fueron funcionales en la etapa de desarrollo inicial, ya no se alinean con la arquitectura robusta y modular exigida para el despliegue final (como la remoción de CommonModule y la transición total hacia el esquema Standalone).
+Durante este primer encuentro, el equipo ejecutó una etapa de refactorización técnica orientada a alinear el código con los estándares más actuales de Angular. Aprovechamos la jornada para realizar una auditoría de buenas prácticas, eliminando elementos que, si bien fueron funcionales en la etapa de desarrollo inicial, ya no se alinean con la arquitectura robusta y modular exigida para el despliegue final (como la remoción de CommonModule).
 
 #### Asignación de actividades
-* **Dario Bosque:** Depuración de código, reemplazo de sintaxis anterior por la estructura nativa de Angular 21 en vistas de Login/Dashboard y adecuación a componentes Standalone (`plant-form.ts`, `Plant-List`, `User-form`, `User-list` y `Sidebar`). Carga inicial del backlog en GitHub Issues.
-* **Florencia Lorenzati:** Estructuración del directorio de recursos estáticos (`public/assets`) y refactorización técnica de la galería de fichas para adecuarla al estándar actual de Angular 21. Desarrollo del crud de usuarios en `views.py`.
-* **Carlos Balbastro:** Maquetado lógico del componente `Register` (exclusivo para docentes) e implementación del control de flujo condicional con la nueva directiva `@if` de Angular 21 en el Dashboard.
+* **Dario Bosque:** Depuración de código, reemplazo de sintaxis anterior por la estructura nativa de Angular 21 en vistas de Login/Dashboard y adecuación a componentes (`plant-form.ts`, `Plant-List`, `User-form`, `User-list` y `Sidebar`). Carga inicial del backlog en GitHub Issues.
+* **Florencia Lorenzati:** Estructuración del directorio de recursos estáticos (`public/assets`) y refactorización técnica de la galería de fichas para adecuarla al estándar actual de Angular. Desarrollo del crud de usuarios en `views.py`.
+* **Carlos Balbastro:** Maquetado lógico del componente `Register` (exclusivo para docentes) e implementación del control de flujo condicional con la nueva directiva `@if` de Angular en el Dashboard.
 * **Eric Heredia:** Refinamiento y tipado estricto en TypeScript para las capturas de datos del formulario de contacto.
 * **Ignacio Bentivoglio:** Integración del Favicon institucional, limpieza general de comentarios en el backend y desarrollo del CRUD de usuarios en `views.py`.
 
@@ -44,7 +44,7 @@ Con los requerimientos oficiales de la Evidencia Integradora 3 consolidados, se 
 - **Objetivo de la sesión:** Validar la integración del MVP, el funcionamiento de la API REST y la consistencia del diseño responsive según los requerimientos de la Evidencia Integradora 3.
 
 ### Análisis del Incremento y Adaptación del Producto:
-1. **Frontend:** Se implementaron componentes Standalone y formularios reactivos con validaciones en tiempo real. La navegación fue optimizada, eliminando redundancias para asegurar una experiencia fluida y responsive.
+1. **Frontend:** Se implementaron componentes y formularios reactivos con validaciones en tiempo real. La navegación fue optimizada, eliminando redundancias para asegurar una experiencia fluida y responsive.
 2. **Backend e Integración:** Se consolidó una API REST robusta en Django REST Framework, con endpoints CRUD operativos para la gestión de usuarios y especies. Se configuró el consumo asincrónico mediante HttpClient y RxJS en Angular para una comunicación estable con MySQL.
 3. **Tratamiento de las Observaciones del Sprint 1:** En concordancia con los procesos de mejora continua del equipo se procesaron las devoluciones del ciclo anterior de la siguiente manera: Se corrigieron las rutas en `app.routes.ts` removiendo la redirección redundante del path vacío. Se depuraron líneas de código comentadas y estilos CSS repetidos en títulos. 
 
@@ -52,7 +52,7 @@ Con los requerimientos oficiales de la Evidencia Integradora 3 consolidados, se 
 - **Fecha de Reunión:** Viernes 05/05 | **Horario:** 17:30 a 18:00 hs
 
 ### 1. ¿Qué salió bien durante este sprint?
-- La transición a arquitectura de componentes Standalone permitió un código más limpio y modular.  
+- La transición a arquitectura de componentes permitió un código más limpio y modular.  
 - Se logró una integración fluida entre Angular y Django tras resolver los bloqueos iniciales de configuración.  
 - El uso de validaciones en formularios reactivos y serializadores aseguró la integridad de los datos en la base de datos.  
 - Optimización visual: Se realizaron ajustes críticos de diseño responsive para garantizar una visualización coherente y profesional en smartphones y tablets, mejorando la usabilidad en áreas clave de la plataforma.  
