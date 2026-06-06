@@ -1,8 +1,8 @@
 # DER
-<img alt="FlorApp-DER" src="https://github.com/user-attachments/assets/54124813-bd62-4445-ad42-45afe9ef00b7" />
+<img width="1322" height="617" alt="DER-FlorApp" src="https://github.com/user-attachments/assets/4ceb9215-8127-487f-9e8a-eddf39885e59" />
 
 # Modelo Relacional
-<img alt="FlorApp-Diagrama Relacional" src="https://github.com/user-attachments/assets/423def21-f2f7-4e02-9acb-65c95f4458b6" />
+<img width="1203" height="460" alt="02_ModeloRelacional_FlorApp" src="https://github.com/user-attachments/assets/2ec1022c-b438-492b-a9e3-54e68dc3493c" />
 
 # Diagrama de Clases
-<img alt="FlorApp-Modelo de Clases_page-0001" src="https://github.com/user-attachments/assets/5be28101-7787-4558-aae8-2b4694f4319c" />
+<img width="1312" height="764" alt="03_DiagramaClases_FlorApp" src="https://github.com/user-attachments/assets/dd4e885c-bbb3-4228-bdda-0d274ed03f3a" />
