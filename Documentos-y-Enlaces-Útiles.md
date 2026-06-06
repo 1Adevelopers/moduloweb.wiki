@@ -2,8 +2,7 @@
 
 | Documentos | Descripción |
 |------------|-------------------------------------------------------------|
-| [Desarrollo Software](https://docs.google.com/document/d/1zg058a5bbeth7lj4P0pVDYGDT9O-WaktXjD6qrJR-YI/edit?usp=sharing) | Documentación inicial de proyecto de software |
-| [Desarrollo Software](https://docs.google.com/document/d/1spWldMM7mvToL1HgA8XrcwyhEJbkuLzaQpby8BTaGn0/edit?usp=sharing) | Anexo Documento Técnico Sprint 2 |
+| [Desarrollo Software](https://docs.google.com/document/d/1zg058a5bbeth7lj4P0pVDYGDT9O-WaktXjD6qrJR-YI/edit?usp=sharing) | Documentación inicial de proyecto de software + Anexo Documento Técnico Sprint 2 |
 | [Figma Wireframes](https://www.figma.com/design/bBayd3vW4ScRLqs3q27Hzi/FlorApp---1A-DEVELOPERS?m=auto&t=poxSkJr75DZ0ioIo-1) | Prototipos visuales y diseño de interfaz de FlorApp. |
 | [Diagramas](https://github.com/1Adevelopers/moduloweb/wiki/Diagramas) | DER - Modelo Relacional - Diagrama de Clases|
 | [DER](https://drive.google.com/file/d/1YX0KcJUetHdXioFPv0ss5zII2uBQzGYC/view) | Diagrama Entidad-Relación de la base de datos. |
